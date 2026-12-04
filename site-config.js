@@ -5,7 +5,7 @@ document.documentElement.classList.add("js");
 window.SITE_CONFIG = {
   // Formspree form ID, e.g. "xyzabcd" from https://formspree.io/f/xyzabcd
   // Leave empty and the contact form falls back to opening an email.
-  formspreeId: "",
+  formspreeId: "mkjbwaza",
 
   // GoatCounter site code, e.g. "loganpilcher" for https://loganpilcher.goatcounter.com
   // Leave empty and no analytics are loaded.
